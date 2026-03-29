@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <canvas
+      id="myCanvas"
+      width="400"
+      height="400"
+      style="border: 1px solid #ccc"
+    ></canvas>
+
+    <script>
+      const canvas = document.getElementById("myCanvas");
+      const ctx = canvas.getContext("2d");
+
+      ctx.strokeStyle = "#801a1a"; 
+      ctx.lineWidth = 5;
+      ctx.lineCap = "round";
+
+      let progress = 0;
+
+      function drawLine() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        ctx.beginPath();
+        ctx.moveTo(10, 10);
+
+        ctx.lineTo(10 + progress * 3.8, 10 + progress * 3.8);  // معادله رسم الخط
+        ctx.stroke();
+
+        if (progress < 100) {
+          progress++;
+          requestAnimationFrame(drawLine); 
+        } else {
+          alert("animation end");
+        }
+      }
+
+      drawLine();
+    </script>
+  </body>
+</html>

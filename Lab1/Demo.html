@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <video id="myVideo" src="video/frozen.mp4" width="800" height="auto" poster="frozen_Poster.jpg"></video>
+   <br>
+   <br>
+
+    <input type="range" id="progressBar" min="0" max="100" value="0">
+    <input type="button" value="play" id="playBtn">
+    <input type="button" value="stop" id="stopBtn">
+    <input type="button" value="Mute" id="MuteBtn">
+        
+    <input type="range" id="volumeSlider" min="0" max="1" step="0.1">
+
+    <br><br>
+
+    
+
+    <input type="button" value="<<" id="backDoubleBtn">
+    <input type="button" value="<" id="backBtn">
+    <input type="button" value=">" id="forwardBtn">
+    <input type="button" value=">>" id="forwardDoubleBtn">
+
+    <br><br>
+
+    <label>Speed:</label>
+    <input type="range" id="speedBar" min="0.5" max="2" step="0.1" value="1">
+    <span id="speedValue">1x</span>
+
+   <style>
+        #progressBar {
+        width: 800px;
+        height: 8px;
+        cursor: pointer;
+    }
+   </style>
+    <script src="script.js"></script>
+</body>
+</html>
